@@ -23,10 +23,11 @@ redirect_from:
   * 2024: December
 * EMNLP 2026 Industry track
 * ECIR 2026 - IR-for-Good track
-* EACL Student Research Workshop (SRW) 2026
-* 6th Workshop on Gender Bias in Natural Language Processing (GEBNLP 2025)
+* EACL Student Research Workshop (SRW) 2026 & 2027
+* 1st Multidisciplinary Workshop on NLP for Democracies (MultiDems 2027)
 * 8th & 9th Workshop on Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP 2025 & 2026)
 * 5th Workshop on NLP for Positive Impact (NLP4PI 2026)
+* 6th Workshop on Gender Bias in Natural Language Processing (GEBNLP 2025)
 * CLIN 34 
 
 ## Volunteering
