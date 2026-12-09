@@ -1,6 +1,6 @@
 ---
-permalink: /service/
-title: "Service"
+permalink: /other/
+title: "Other"
 author_profile: true
 redirect_from:
   - /service.html
@@ -33,3 +33,6 @@ redirect_from:
 ## Volunteering
 * ACL 2025
 * COLM 2024
+
+## Media
+* The project I worked on with Debora Nozza while visiting her at MilaNLP got turned into a story for children aged 6–10 by Bocconi: "[L’albero che dava sempre ragione / The Tree That Always Agreed](https://www.unibocconi.it/it/hub-news-ed-eventi/ricerca-racconta)".
